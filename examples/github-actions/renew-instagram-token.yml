@@ -1,0 +1,34 @@
+name: Renew the Instagram token (1st and 15th)
+
+on:
+  schedule:
+    - cron: "0 6 1,15 * *"   # token lasts 60 days, renew every 15
+  workflow_dispatch:
+
+# Copy this file to .github/workflows/ in YOUR OWN repository to use it.
+# The guard below keeps forks from running it: replace OWNER/REPO.
+permissions:
+  contents: read
+
+jobs:
+  renovar:
+    if: github.repository == 'OWNER/REPO'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - id: troca
+        run: python scripts/renova_token_instagram.py
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_APP_SECRET: ${{ secrets.INSTAGRAM_APP_SECRET }}
+          INSTAGRAM_APP_ID: ${{ secrets.INSTAGRAM_APP_ID }}
+      # GITHUB_TOKEN cannot write secrets. GH_PAT must be a fine-grained token
+      # limited to this one repository, with the permission "Secrets: read and write".
+      - run: gh secret set INSTAGRAM_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" --body "$NOVO"
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          NOVO: ${{ steps.troca.outputs.token }}

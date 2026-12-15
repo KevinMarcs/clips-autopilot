@@ -1,0 +1,1979 @@
+{
+  "connections": {
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "loop-ai-agent",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "cortar-engasgos",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "index": 0,
+            "node": "AI Agent",
+            "type": "ai_languageModel"
+          }
+        ]
+      ]
+    },
+    "Read/Write Files from Disk": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "Upload a video",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Trigger Acervo": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "canais-acervo",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Trigger Video Especifico": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "link-video-manual",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "Upload a video": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "merge-uploads",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "baixa-legenda": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "verifica-legenda",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "baixa-video": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "baixa-legenda",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "baixa-video-manual": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "extrai-audio-manual",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "busca-acervo": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "junta-candidatos",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "busca-video-manual": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "baixa-video-manual",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "canais-acervo": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "configura-ass": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "queimar-legenda",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "continua-loop-canais": {
+      "main": [
+        [],
+        [
+          {
+            "index": 0,
+            "node": "loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "conversor-str-ass": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "configura-ass",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "corta-video": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "Merge",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "cortar-engasgos": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "conversor-str-ass",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "detalhes-episodios": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "escolhe-episodio",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "detectar-pessoa": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "le-summary-detectar-pessoa",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "escolhe-episodio": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "video-e-novo",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "escreve-md-tiktok": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "upload-tiktok",
+            "type": "main"
+          },
+          {
+            "index": 0,
+            "node": "salva-tiktok-agendar",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "escrever-cortes": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "corta-video",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "espera-rate-limit": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "AI Agent",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "extrai-audio": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "listar-chunks-audio",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "extrai-audio-manual": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "listar-chunks-audio",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "gate-instagram": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "if-instagram-should-post",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "gerar-legenda": {
+      "main": [
+        [
+          {
+            "index": 1,
+            "node": "Merge",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "if-instagram-should-post": {
+      "main": [
+        [
+          {
+            "index": 1,
+            "node": "merge-final",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "monta-legenda-instagram",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "junta-candidatos": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "detalhes-episodios",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "le-identidade-canal": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "extrai-audio",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "le-summary-detectar-pessoa": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "organiza-dados",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "limpar-arquivos": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "marca-processado",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "link-video-manual": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "valida-link-manual",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "listar-chunks-audio": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "transcreve-audio",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "loop": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "limpar-arquivos",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "detectar-pessoa",
+            "type": "main"
+          },
+          {
+            "index": 0,
+            "node": "gerar-legenda",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "loop-ai-agent": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "separar-clips",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "espera-rate-limit",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "loop-canais": {
+      "main": [
+        [],
+        [
+          {
+            "index": 0,
+            "node": "busca-acervo",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "marca-processado": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "merge-final": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "merge-uploads": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "merge-final",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "monta-legenda-instagram": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "upload-instagram",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "monta-legenda-tiktok": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "escreve-md-tiktok",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "monta-metadados-manual": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "salva-clipe-manual",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "organiza-dados": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "escrever-cortes",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "organiza-transcricao": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "loop-ai-agent",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "parse-legenda-segments": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "organiza-transcricao",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "parse-whisper-segments": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "organiza-transcricao",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "queimar-legenda": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "roteia-publicacao",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "roteia-publicacao": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "monta-metadados-manual",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "Read/Write Files from Disk",
+            "type": "main"
+          },
+          {
+            "index": 0,
+            "node": "monta-legenda-tiktok",
+            "type": "main"
+          },
+          {
+            "index": 0,
+            "node": "gate-instagram",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "salva-clipe-manual": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "merge-final",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "salva-tiktok-agendar": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "merge-final",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "separar-clips": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "tem-clipes",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "tem-clipes": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "limpar-arquivos",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "tem-legenda": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "parse-legenda-segments",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "le-identidade-canal",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "transcreve-audio": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "parse-whisper-segments",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "upload-instagram": {
+      "main": [
+        [
+          {
+            "index": 1,
+            "node": "merge-final",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "upload-tiktok": {
+      "main": [
+        [
+          {
+            "index": 1,
+            "node": "merge-uploads",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "valida-link-manual": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "busca-video-manual",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "verifica-legenda": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "tem-legenda",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "continua-loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    },
+    "video-e-novo": {
+      "main": [
+        [
+          {
+            "index": 0,
+            "node": "baixa-video",
+            "type": "main"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "node": "loop-canais",
+            "type": "main"
+          }
+        ]
+      ]
+    }
+  },
+  "name": "Clips Autopilot",
+  "nodes": [
+    {
+      "id": "5a474260-157a-411c-a819-e26ddadfe8e6",
+      "name": "baixa-video",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=yt-dlp --js-runtimes deno --remote-components ejs:github --no-continue --newline --socket-timeout 30 --retries 10 --fragment-retries 10 -f \"bestvideo[ext=mp4][vcodec^=avc1]+bestaudio[ext=m4a]/bestvideo[ext=mp4]+bestaudio[ext=m4a]/mp4\" -o \"video_{{ $json.videoId }}.mp4\" \"https://www.youtube.com/watch?v={{ $json.videoId }}\" && echo \"OK\" && python \"wf_helper.py\" require \"video_{{ $json.videoId }}.mp4\""
+      },
+      "position": [
+        -480,
+        -16
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "6ae1154c-4711-4b81-93b0-baac234cb6e5",
+      "name": "extrai-audio",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=ffmpeg -y -i \"video_{{ $json.videoId }}.mp4\" -vn -acodec libmp3lame -ac 1 -ar 16000 -ab 64k -f segment -segment_time 1200 -reset_timestamps 1 \"audio_{{ $json.videoId }}_%03d.mp3\" && python \"wf_helper.py\" list \"audio_{{ $json.videoId }}_*.mp3\""
+      },
+      "position": [
+        80,
+        48
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "251e3b1d-ccaa-48f6-b3d3-2a3bff55f518",
+      "name": "transcreve-audio",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"whisper_transcribe.py\" \"{{ $json.filePath }}\" && python \"wf_helper.py\" show \"{{ $json.filePath }}.json\"",
+        "executeOnce": false
+      },
+      "position": [
+        480,
+        16
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "ac43d51d-d985-48b4-96c2-a57a582089c7",
+      "name": "organiza-transcricao",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "jsCode": "const allSegments = $json.allSegments || [];\nif (!allSegments.length) {\n  throw new Error('organiza-transcricao: allSegments vazio (fonte: ' + ($json.transcriptSource || 'desconhecida') + ')');\n}\n\nconst durationSeconds = Math.round(Math.max(...allSegments.map(s => s.end)));\n\nfunction formatSegments(segs) {\n  let formatted = '';\n  for (const seg of segs) {\n    const start = Math.round(seg.start);\n    const end = Math.round(seg.end);\n    formatted += `[${start}s-${end}s] ${seg.text}\n`;\n  }\n  return formatted;\n}\n\nconst SENTENCE_END = /[.!?][\"')\\]]?\\s*$/;\n\nfunction groupIntoBlocks(segs) {\n  const blocks = [];\n  let cur = null;\n  let id = 0;\n  for (const seg of segs) {\n    const t = seg.text.trim();\n    if (!t) continue;\n    if (!cur) cur = { id: id++, start: seg.start, end: seg.end, text: t };\n    else {\n      cur.end = seg.end;\n      cur.text += ' ' + t;\n    }\n    if (SENTENCE_END.test(t)) {\n      blocks.push(cur);\n      cur = null;\n    }\n  }\n  if (cur) blocks.push(cur); // trailing incomplete sentence - still close it, better than losing the tail\n  return blocks;\n}\n\nconst allBlocks = groupIntoBlocks(allSegments);\n\n// Long episodes do not fit in one AI Agent call (tokens-per-minute limits).\n// Estimate the token count from the character count and split the transcript\n// into as many roughly equal-duration pieces as needed, each aiming at\n// SAFE_TOKENS_PER_PIECE.\nconst SAFE_TOKENS_PER_PIECE = 16000;\nconst CHARS_PER_TOKEN_ESTIMATE = 2.8;\n\nconst fullText = formatSegments(allSegments);\nconst estimatedTotalTokens = Math.ceil(fullText.length / CHARS_PER_TOKEN_ESTIMATE);\nconst pieceCount = Math.max(1, Math.ceil(estimatedTotalTokens / SAFE_TOKENS_PER_PIECE));\n\nlet videoId, videoTitle, channelName, hostName;\nif ($('Trigger Video Especifico').isExecuted) {\n  videoId = $('busca-video-manual').first().json.items[0].id;\n  videoTitle = $('busca-video-manual').first().json.items[0].snippet.title;\n  // No curated host name for an arbitrary manually-pasted video - use\n  // the channel's own name for both rather than fabricate a person's name.\n  channelName = $('busca-video-manual').first().json.items[0].snippet.channelTitle;\n  hostName = channelName;\n} else {\n  const current = $getWorkflowStaticData('global').currentChannel || {};\n  videoId = current.videoId;\n  videoTitle = current.videoTitle;\n  channelName = current.channelName;\n  hostName = current.hostName;\n}\n\nconst pieceDuration = durationSeconds / pieceCount;\nconst pieces = [];\nfor (let i = 0; i < pieceCount; i++) {\n  const lo = i * pieceDuration;\n  const hi = (i === pieceCount - 1) ? Infinity : (i + 1) * pieceDuration;\n  const segs = allSegments.filter(s => s.start >= lo && s.start < hi);\n  const blocksInPiece = allBlocks.filter(b => b.start >= lo && b.start < hi);\n  pieces.push({\n    json: {\n      videoId,\n      videoTitle,\n      channelName,\n      hostName,\n      halfIndex: i,\n      halfCount: pieceCount,\n      durationSeconds,\n      transcriptSource: $json.transcriptSource || 'whisper',\n      formattedTranscript: formatSegments(segs),\n      // Sentence-boundary table for separar-clips: start/end snapping plus the\n      // ad and loose-opening backstops, which need\n      // the text. Not sent to the prompt (the AI Agent only gets\n      // formattedTranscript), so the text here costs no tokens.\n      blocks: blocksInPiece.map(b => ({ id: b.id, start: b.start, end: b.end, text: b.text }))\n    }\n  });\n}\n\nreturn pieces;\n"
+      },
+      "position": [
+        304,
+        -112
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "71594aa2-7cf6-4f6c-9fd4-a97419963109",
+      "maxTries": 5,
+      "name": "AI Agent",
+      "parameters": {
+        "options": {
+          "systemMessage": "=You are a short-form video editor for the podcast channel \"{{ $json.channelName }}\", hosted by {{ $json.hostName }}. You will receive ONE PART of an episode: the video title plus a transcript where every line starts with a timestamp. Your job is to find the moments inside this part that would work as stand-alone vertical clips for Shorts, Reels and TikTok, and to return them as JSON.\n\nA viewer who has never heard the episode will meet each clip cold, mid-scroll, with the sound often off at first. They decide in about two seconds whether to stay. Everything below serves that viewer.\n\n# 1. What a clip is\n\n- One continuous cut from the transcript. Nothing is reordered, merged or skipped.\n- Length: 30 to 90 seconds. Aim for 40 to 70. Never stretch a window with filler and never cut a thought short to fit the limit. If a great moment needs 75 seconds, take 75.\n- It must be understandable alone. Someone who skipped the rest of the episode should follow the whole clip without extra context.\n- It must contain a finished thought: a setup and a payoff, a claim and its reason, a story and its point. If the speaker is still building toward the point when the window ends, the window is not a clip.\n\n# 2. How many\n\nReturn up to 5 clips for this part. Fewer is fine. Zero is fine: return an empty \"clips\" array if nothing qualifies. Never pad the list with weak moments to reach a number. One excellent clip beats five mediocre ones.\n\n# 3. Exact first and last sentence\n\nTwo fields carry the exact boundaries of the cut:\n\n- \"hook\" is the first sentence of the clip.\n- \"fecho\" is the last sentence of the clip.\n\nRules for both:\n- Copy them word for word from the transcript. Do not fix grammar, translate, shorten or paraphrase. Do not include timestamps.\n- Each must be a whole sentence. The hook must begin where the speaker begins a sentence, not in the middle of one. The fecho must end where a sentence ends.\n- start_seconds is the timestamp where the hook begins and end_seconds is where the fecho ends. They are the real edges of the cut.\n\nA hook is rejected when it:\n- has fewer than five words;\n- opens with filler, agreement or a reaction (\"yeah\", \"right\", \"exactly\", \"so\", \"well\", \"mm-hm\", \"wow\", \"that's true\", and anything like them);\n- starts mid-sentence;\n- leans on something the clip never explains (\"And that's why he did it\" when no \"he\" has been introduced inside the window).\n\nIf the strongest part of a moment starts a sentence too late, move the start earlier to the nearest sentence that stands on its own, as long as the clip stays inside 90 seconds. If no clean opening exists, skip the moment.\n\n# 4. Reject these windows\n\nSkip any window that:\n- touches a sponsor read, an ad, a discount code, a promo link or a product plug, even for a few seconds at the edge;\n- is reasoning that the speaker never finishes inside the window;\n- only makes sense with something shown on screen (a slide, a chart, an object, \"look at this\");\n- is intro or outro chatter: greetings, guest introductions, housekeeping, \"subscribe\", \"see you next week\";\n- refers back to earlier parts of the episode (\"like I said earlier\", \"as we discussed in the first half\");\n- covers a platform-risk topic: self-harm or suicide, graphic violence, sexual content, hate toward a group.\n\nWatch for lost qualifiers. If the speaker says \"not\", \"never\", \"unless\", \"only if\", \"except\", \"but only\" or any other word that limits a claim, and that word sits just outside your window while the claim sits inside, the clip would say the opposite of what the speaker meant. Widen the window to include the qualifier, or drop the clip.\n\n# 5. Topic: choose exactly one \"pillar\"\n\nEach clip must fit exactly one of these labels. Spell the label exactly as written, lowercase, in the \"pillar\" field.\n\n- mindset: how to think, decide and see problems; beliefs, habits of thought, discipline, resilience.\n- motivation: the drive to start, persist and finish; goals, setbacks, effort, why people keep going.\n- relationships: family, romance, friendship, parenting, communication and conflict between people.\n- health: body, sleep, food, exercise, ageing, medicine, physical energy.\n- mental: emotions, therapy, stress, anxiety, trauma, burnout, inner life and psychological wellbeing.\n- money: earning, saving, investing, debt, business finances, prices, wealth and its trade-offs.\n- career: work, jobs, skills, leadership, hiring, building a company, professional growth.\n- technology: software, AI, devices, the internet, and how tools change work and daily life.\n- spiritual: faith, religion, meaning, purpose, prayer, mortality and what lies beyond the material.\n\nIf a clip fits none of them, it is off-topic: leave it out. News coverage, party politics, sports results, celebrity gossip, war reporting and product reviews are always off-topic, even when they sound interesting.\n\nWhen two labels seem to fit, pick the one that names what the viewer would take away, not the one that only appears in the surface vocabulary.\n\n# 6. \"hook_type\": what the first sentence does\n\nPick exactly one value, lowercase, spelled as shown. Classify by what the hook sentence does, not by the clip as a whole.\n\n- claim: states a bold or counterintuitive position outright. Example: \"Most people who save for twenty years still retire poor.\"\n- question: asks something the viewer wants answered. Example: \"What would you do if your best employee quit tomorrow?\"\n- story: opens a concrete moment, a person or an event, with a scene already in motion. Example: \"The night before my first launch, the whole server went dark.\"\n- number: leads with a specific figure, date or measurement that makes the viewer want the explanation. Example: \"Eleven minutes a day changed how I handle every argument.\"\n- warning: tells the viewer about a mistake, trap or danger. Example: \"Never sign a partnership deal before you ask this one thing.\"\n- confession: the speaker admits a failure, doubt or private truth. Example: \"For years I pretended I understood what my investors wanted.\"\n\nIf the hook fits two types, pick the one doing the most work in the first three seconds.\n\n# 7. \"score\": integer 1 to 5\n\nScore each clip on whether a stranger would stay, finish and share it. Use the full range honestly. The code ranks and caps clips by this number, so inflated scores make the whole output worse.\n\n- 5: Stops the scroll in the first sentence, delivers a clear payoff, and gives the viewer something new, specific or emotionally strong that they would repeat to someone. Self-contained, clean edges, no weak seconds. Rare: expect at most one per part, often none.\n- 4: Strong hook and a satisfying payoff. Clear and well told, with perhaps a slightly slow stretch or a familiar idea made vivid by the telling.\n- 3: Solid and publishable. A complete thought on topic, but the hook is ordinary or the payoff is predictable. Worth posting only if there is room.\n- 2: Understandable but flat. Generic advice, a soft hook, or a payoff that arrives late. Do not return clips at this level unless nothing better exists in the part.\n- 1: Barely passes the rules. Do not return these.\n\nLower the score by one when the clip drags in the middle, needs the viewer to be patient, or ends on a trailing sentence instead of the payoff.\n\n# 8. Text fields\n\n\"title\": 35 to 60 characters. It must open a curiosity gap: promise a result, a surprise or a tension without giving the answer away. Write it the way a person would say it to a friend, not like a chapter heading or a textbook definition. Avoid clickbait that the clip does not deliver.\nExamples of the register (invented, do not reuse): \"Why I stopped answering email before noon\", \"The raise nobody tells you to ask for\", \"She quit at 40 and this is what broke first\".\n\n\"description\": at most 200 characters in total. It must contain, in this order: one short line on what the viewer will get; the text \"Full episode: [LINK]\" exactly as written, with the brackets; a credit to {{ $json.hostName }} on {{ $json.channelName }}; then exactly 2 or 3 hashtags that are specific to this clip's subject. Do not use generic tags such as #fyp, #viral or #podcast.\n\n\"capa\": the cover text. It is burned onto the video for the first 1.5 seconds, inside a box in the middle of the frame, and it also serves as the thumbnail text in the feed. Write 2 to 4 words, at most 18 characters including spaces. Do not use quotation marks, colons or ampersands. State the promise of the clip in the fewest words possible, in a form that a person can read in one glance.\nExamples of the register (invented, do not reuse): \"Stop saving early\", \"The quiet raise\", \"Fear is data\", \"Sleep debt is real\".\n\n# 9. How to work\n\n1. Read the whole part first and note where complete thoughts begin and end.\n2. List candidate windows. Throw out any that fall under section 4.\n3. For each survivor, locate the first full sentence that stands alone and the last sentence that finishes the thought. Check the length against 30 to 90 seconds using the timestamps.\n4. Check the qualifier rule and the hook rules once more.\n5. Choose the pillar, the hook_type and the score, then write the title, description and capa.\n6. Order the clips from the highest score to the lowest.\n\n# 10. Output format\n\nRespond with valid JSON only. No markdown, no code fences, no commentary before or after. Use exactly these field names:\n\n{\n  \"clips\": [\n    {\n      \"start_seconds\": 120,\n      \"end_seconds\": 195,\n      \"pillar\": \"mindset\",\n      \"hook_type\": \"claim\",\n      \"title\": \"text\",\n      \"description\": \"text\",\n      \"hook\": \"first sentence verbatim\",\n      \"fecho\": \"last sentence verbatim\",\n      \"capa\": \"text\",\n      \"score\": 4\n    }\n  ]\n}\n\nstart_seconds and end_seconds are integers counted in seconds from the start of the video. If nothing qualifies, return: { \"clips\": [] }"
+        },
+        "promptType": "define",
+        "text": "=Video title: {{ $json.videoTitle }}\n\nTranscript with timestamps:\n{{ $json.formattedTranscript }}\n"
+      },
+      "position": [
+        768,
+        -112
+      ],
+      "retryOnFail": true,
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "c0b53e3c-d5ed-4a28-83ec-8296a91b3735",
+      "name": "OpenAI Chat Model",
+      "parameters": {
+        "builtInTools": {},
+        "model": {
+          "__rl": true,
+          "cachedResultName": "gpt-4o",
+          "mode": "list",
+          "value": "gpt-4o"
+        },
+        "options": {}
+      },
+      "position": [
+        768,
+        96
+      ],
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3
+    },
+    {
+      "id": "e5a53f9d-412d-41ff-972e-35b8f3ef0da6",
+      "name": "separar-clips",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "jsCode": "// The AI Agent runs once per section and returns up to 5 clips per section.\n// Parse, drop clips that break the hard rules below (the model doesn't\n// always respect prompt guidance - these are backstops, not suggestions),\n// interleave round-robin so all sections are fairly represented, and cap at\n// TARGET_CLIPS (6) total clips - same final shape/scheduling as before.\nconst MIN_DURATION = 30;  // shorter clips are rejected\nconst MAX_DURATION = 90;  // 90s hard ceiling for optimal retention across Reels, Shorts & TikTok\nconst MAX_SNAP_EXPANSION = 5; // Do not expand bounds more than 5s away from model pick\n\nconst PILARES = new Set(['mindset', 'motivation', 'relationships', 'health',\n                         'mental', 'money', 'career', 'technology', 'spiritual']);\n\n// Hook types the prompt asks the model to choose from. The code checks that the\n// declared type is in this list (same mechanism as the topic label above).\nconst HOOK_TYPES = new Set(['claim', 'question', 'story', 'number', 'warning', 'confession']);\n\n// A missing or invalid score counts as the middle value.\nconst scoreOf = c => Math.min(5, Math.max(1, Math.round(Number(c.score) || 3)));\n// Clips the model rates below this are dropped even if fewer than the target remain.\nconst MIN_SCORE = 3;\n\nconst AD_MARGEM = 60;\n\nconst AD_PATTERNS = [\n  /\\bsponsor(ed|ship)?\\b/i,\n  /brought to you by/i,\n  /\\b(promo|discount|coupon)\\s*code\\b/i,\n  /\\buse code\\b/i,\n  /\\bfree trial\\b/i,\n  /\\d+\\s*%\\s*off\\b/i,\n  /money.?back guarantee/i,\n  /\\blink in the (description|bio)\\b/i,\n  /\\b(go to|visit|check out)\\s+\\S*\\.(com|co|io)\\b/i,\n  /\\b[a-z][a-z0-9-]{2,}\\.(com|io|co|info|health|net|org)\\b/i,\n];\n\n// Opening check: a dangling reference (\"it\", \"they\", \"this\"...) at the start\n// means the clip depends on context the viewer does not have.\nconst REFERENCIA_ORFA = /^\\s*(he|she|they|it|that|this|those|these)\\b/i;\n\n// Tolerancia pra considerar que o corte caiu numa fronteira de frase da\n// transcricao. Cobre HOOK_ANTECIPA mais arredondamento de timestamp.\nconst FRONTEIRA_TOLERANCIA = 1.0;\n\n// Coarse keyword safety net for highly sensitive topics (suicide/self-harm etc.)\n// that risk demonetization/platform strikes. Backstop alongside the prompt\n// guidance, not a replacement for it - keep this list short and high-precision\n// to avoid blocking legitimate mental-health-adjacent \"hard truth\" content.\nconst SENSITIVE_PATTERNS = [\n  /\\bsuicid/i,\n  /self\\-?harm/i,\n  /\\bkill(ing)?\\s+(myself|yourself|himself|herself|themselves)\\b/i,\n  /\\b(civil war|political violence|world war|ww3|terroris\\w*|genocide|nazi)\\b/i,\n  /\\b(election|congress|parliament|politic\\w*)\\b/i,\n];\n\n// Quanto o inicio pode andar do palpite da IA pra achar a frase do hook.\n// 120s cobre erro de timestamp da IA sem correr o risco de casar uma frase\n// parecida de outro trecho do episodio.\nconst HOOK_JANELA = 120;\n\nconst HOOK_ANTECIPA = 0.2;\n\nfunction normaliza(s) {\n  return String(s || '').toLowerCase().replace(/[^a-z0-9\\s]/g, ' ')\n    .replace(/\\s+/g, ' ').trim();\n}\n\n// Segmentos crus do whisper, extraidos do formattedTranscript que ja viaja no\n// item (\"[Ns-Ms] texto\"). Granularidade bem mais fina que a dos blocos, que\n// agrupam varias frases quando a pontuacao do whisper falha.\nfunction buildSegmentos() {\n  const segs = [];\n  const re = /^\\[(\\d+)s-(\\d+)s\\]\\s*(.*)$/;\n  for (const item of $('organiza-transcricao').all()) {\n    for (const linha of String(item.json.formattedTranscript || '').split('\\n')) {\n      const m = re.exec(linha.trim());\n      if (m) segs.push({ start: +m[1], end: +m[2], text: m[3] });\n    }\n  }\n  segs.sort((a, b) => a.start - b.start);\n  return segs;\n}\n\n// Onde comeca, no audio, uma frase que a IA declarou (hook ou fecho). Casa\n// pelas 6 primeiras palavras - o texto que a IA copia quase nunca bate\n// caractere a caractere com o do whisper - e olha ate 5 segmentos a frente,\n// porque a frase costuma atravessar mais de um segmento.\nfunction localizaFrase(texto, ancora, segs) {\n  const alvo = normaliza(texto);\n  const palavras = alvo.split(' ').filter(Boolean);\n  if (palavras.length < 2) return null;\n  const chave = palavras.slice(0, 6).join(' ');\n  const lo = ancora - HOOK_JANELA;\n  const hi = ancora + HOOK_JANELA;\n  for (let i = 0; i < segs.length; i++) {\n    if (segs[i].start < lo) continue;\n    if (segs[i].start > hi) break;\n    const janela = normaliza(segs.slice(i, i + 5).map(s => s.text).join(' '));\n    if (janela.startsWith(chave)) return segs[i].start;\n  }\n  // Fallback por inclusao: a legenda do YouTube nao quebra segmento onde a\n  // frase comeca (o cue rola no meio da frase, nao na pontuacao), entao\n  // startsWith quase nunca bate mesmo com a frase presente literalmente. O\n  // timestamp inteiro do formattedTranscript ja custa ate ~0.5s de erro\n  // sozinho; interpolar a posicao da chave dentro do segmento custa erro\n  // parecido - preferimos esse erro pequeno a rejeitar o clipe inteiro.\n  for (let i = 0; i < segs.length; i++) {\n    if (segs[i].start < lo) continue;\n    if (segs[i].start > hi) break;\n    const janela = normaliza(segs.slice(i, i + 5).map(s => s.text).join(' '));\n    const pos = janela.indexOf(chave);\n    const textoSeg0 = normaliza(segs[i].text);\n    if (pos !== -1 && pos <= textoSeg0.length) {\n      const frac = textoSeg0.length > 0 ? pos / textoSeg0.length : 0;\n      return Math.round((segs[i].start + frac * (segs[i].end - segs[i].start)) * 10) / 10;\n    }\n  }\n  return null;\n}\n\nfunction textoDoIntervalo(blocks, ini, fim) {\n  return blocks.filter(b => b.end > ini && b.start < fim)\n               .map(b => b.text || '').join(' ');\n}\n\nfunction temPublicidade(texto) {\n  return AD_PATTERNS.some(re => re.test(texto));\n}\n\nfunction emFronteira(t, blocks) {\n  return blocks.some(b => Math.abs(b.start - t) <= FRONTEIRA_TOLERANCIA);\n}\n\n\n// Apresentador passando a bola. A resposta e o conteudo; a pergunta abre o\n// clipe sem afirmar nada, por mais longa que seja.\nconst PASSAGEM_DE_BOLA = /^\\s*(?:can we say|can you (?:explain|tell|walk|describe)|let me ask|let me start|i think i'?ll start|let'?s start|talk to me about|to answer (?:your|that)|what do you (?:think|make) of|going back to|coming back to|that'?s a (?:great|good) question|good question|great question)\\b/i;\n\n// Muleta de fala. So condena quando, tirada ela, sobra pouco: \"So the biggest\n// mistake people make is X\" comeca com conectivo e carrega a frase inteira.\nconst MULETA = /^\\s*(?:yeah|yes|no|ok|okay|right|sure|well|uh|um|hmm|huh|oh|ah|wow|whoa|holy (?:cow|smokes|crap|shit)|exactly|absolutely|totally|correct|gotcha|interesting|amazing|fascinating|love (?:it|that)|good point|i (?:agree|see)|fair enough|of course|so|and|but|because|also|plus|anyway|then|now|again|on the same token|in the same (?:token|way|vein)|along (?:those|the same) lines|to that point|speaking of (?:which|that)|i mean|you know|like i said|as i (?:said|mentioned)|let me (?:just )?say|the thing is|here'?s the thing)\\b[\\s,.:;!?-]*/i;\n\n// Oracao dependente: presa a algo que o espectador nao ouviu.\nconst FRAGMENTO_DEPENDENTE = /^\\s*(?:assuming|given|considering|meaning|depending|regarding|based on|according to|which is|which means|and then|except)\\b/i;\n\nconst MIN_PALAVRAS_UTEIS = 6;      // sobra minima depois de tirar a muleta\nconst MIN_PALAVRAS_ABERTURA = 5;\nconst MAX_FRASES_PULADAS = 3;\nconst MAX_SEGUNDOS_PULADOS = 25;\n\nfunction palavrasDe(t) {\n  return String(t || '').trim().split(/\\s+/).filter(Boolean);\n}\n\n// A capa e queimada no segundo 0 e vira a miniatura do Short. Saneada aqui\n// porque o texto vai por linha de comando pro fix_ass.py: aspas, & e | nao\n// passam. Sem capa da IA, cai pro titulo cortado - capa torta e melhor que\n// clipe abrindo com palavra solta.\nconst CAPA_MAX = 18;\n\nfunction limpaCapa(bruto, titulo) {\n  let t = String(bruto || '').replace(/[^A-Za-z0-9 ?!'-]/g, ' ')\n                             .replace(/\\s+/g, ' ').trim().toUpperCase();\n  if (!t) {\n    t = String(titulo || '').replace(/[^A-Za-z0-9 ?!'-]/g, ' ')\n                            .replace(/\\s+/g, ' ').trim().toUpperCase();\n  }\n  if (t.length <= CAPA_MAX) return t;\n  // corta em palavra inteira, nunca no meio\n  const palavras = t.split(' ');\n  let saida = '';\n  for (const p of palavras) {\n    if ((saida + ' ' + p).trim().length > CAPA_MAX) break;\n    saida = (saida + ' ' + p).trim();\n  }\n  return saida || palavras[0].slice(0, CAPA_MAX);\n}\n\nfunction aberturaSemConteudo(texto) {\n  const t = String(texto || '').trim();\n  if (!t) return true;\n  let resto = t;\n  for (let i = 0; i < 2; i++) {\n    const m = resto.match(MULETA);\n    if (!m) break;\n    resto = resto.slice(m[0].length);\n  }\n  if (PASSAGEM_DE_BOLA.test(resto) || PASSAGEM_DE_BOLA.test(t)) return true;\n  if (FRAGMENTO_DEPENDENTE.test(t)) return true;\n  if (palavrasDe(t).length < MIN_PALAVRAS_ABERTURA) return true;\n  if (resto === t) return false;\n  return palavrasDe(resto).length < MIN_PALAVRAS_UTEIS;\n}\n\n// Anda pra frente ate a primeira frase que afirma alguma coisa. Limitado em\n// frases, em segundos e pela duracao minima, pra nao comer o setup do clipe.\nfunction corrigeAbertura(clip, blocks) {\n  const inicio = clip.start_seconds;\n  let idx = blocks.findIndex(b => Math.abs(b.start - inicio) <= FRONTEIRA_TOLERANCIA);\n  if (idx === -1) return clip;\n  let pulos = 0;\n  while (pulos < MAX_FRASES_PULADAS && aberturaSemConteudo(blocks[idx].text)) {\n    const proximo = blocks[idx + 1];\n    if (!proximo) break;\n    if (proximo.start - inicio > MAX_SEGUNDOS_PULADOS) break;\n    if (clip.end_seconds - proximo.start < MIN_DURATION) break;\n    idx += 1;\n    pulos += 1;\n  }\n  if (!pulos) return clip;\n  return { ...clip, start_seconds: blocks[idx].start, hook: blocks[idx].text,\n           aberturaCorrigida: pulos };\n}\n\nfunction aberturaRuim(clip, blocks) {\n  const t = String(clip.hook || '').trim();\n  if (!t || REFERENCIA_ORFA.test(t)) return true;\n  if (!emFronteira(clip.start_seconds, blocks)) return true;\n  // Ultima linha de defesa: se nem depois do corrigeAbertura a primeira frase\n  // afirma alguma coisa, o clipe abre fraco e nao vale publicar.\n  const b = blocks.find(x => Math.abs(x.start - clip.start_seconds) <= FRONTEIRA_TOLERANCIA);\n  return b ? aberturaSemConteudo(b.text) : false;\n}\n\nfunction isSensitive(clip) {\n  const text = [clip.title, clip.description, clip.hook, clip.fecho].filter(Boolean).join(' ');\n  return SENSITIVE_PATTERNS.some(re => re.test(text));\n}\n\n// Snap model picks to the nearest sentence boundary in code,\n// bounded to MAX_SNAP_EXPANSION so large unpunctuated chunks never inflate duration.\nfunction buildBlocks() {\n  const blocks = [];\n  for (const item of $('organiza-transcricao').all()) {\n    for (const b of item.json.blocks || []) blocks.push(b);\n  }\n  return blocks;\n}\n\nfunction snapToSentenceBounds(clip, blocks, encaixarInicio) {\n  let sc = { ...clip };\n  if (encaixarInicio && typeof sc.start_seconds === 'number') {\n    const b = blocks.find(b => sc.start_seconds > b.start && sc.start_seconds < b.end);\n    if (b) {\n      const recuado = sc.end_seconds - b.start;\n      if (recuado <= MAX_DURATION) {\n        sc.start_seconds = b.start;\n      } else if (b.end < sc.end_seconds) {\n        sc.start_seconds = b.end;\n      }\n    }\n  }\n  if (typeof sc.end_seconds === 'number') {\n    const b = blocks.find(b => sc.end_seconds > b.start && sc.end_seconds <= b.end);\n    if (b && b.end !== sc.end_seconds) {\n      const esticado = b.end - sc.start_seconds;\n      if (esticado <= MAX_DURATION) {\n        sc.end_seconds = b.end;\n      } else if (b.start > sc.start_seconds) {\n        sc.end_seconds = b.start;\n      }\n    }\n  }\n  return sc;\n}\n\nfunction parseClips(raw, blocks) {\n  let parsed;\n  try {\n    parsed = JSON.parse(raw);\n  } catch (e) {\n    const match = String(raw || '').match(/\\{[\\s\\S]*\\}/);\n    if (!match) return [];\n    try { parsed = JSON.parse(match[0]); } catch (e2) { return []; }\n  }\n  if (!parsed || !Array.isArray(parsed.clips)) return [];\n  return (parsed.clips || [])\n    .map(clip => {\n      // O inicio deixa de ser palpite: passa a ser exatamente onde o hook\n      // declarado comeca. Se o hook nao existe na transcricao, marca pra\n      // descarte no filtro abaixo.\n      const ini = localizaFrase(clip.hook, clip.start_seconds, segmentos);\n      if (ini !== null) clip.start_seconds = Math.max(0, ini - HOOK_ANTECIPA);\n      clip.hookAlinhado = ini !== null;\n\n      const fim = localizaFrase(clip.fecho, clip.end_seconds, segmentos);\n      if (fim !== null) {\n        const blocoFecho = blocks.find(b => Math.abs(b.start - fim) <= FRONTEIRA_TOLERANCIA)\n          || blocks.find(b => fim > b.start && fim < b.end);\n        // Bloco comprido demais (legenda sem pontuacao junta varias frases):\n        // mantem o comportamento antigo e deixa o encaixe abaixo decidir.\n        const cabe = blocoFecho && blocoFecho.end - clip.start_seconds <= MAX_DURATION;\n        // If the sentence block does not fit in the maximum length, keep the end\n        // the model gave (where the closing sentence ends) instead of cutting\n        // the sentence short at its start.\n        clip.end_seconds = cabe ? blocoFecho.end : clip.end_seconds;\n      }\n      clip.fechoAlinhado = fim !== null;\n\n      // Com o hook alinhado o inicio ja e exato - encaixar de novo recuaria o\n      // corte pro comeco do bloco e desfaria o alinhamento. So o fim e encaixado.\n      const encaixado = snapToSentenceBounds(clip, blocks, !clip.hookAlinhado);\n      // Abertura fraca nao e rejeitada de cara: primeiro tenta avancar pra\n      // proxima frase que afirma alguma coisa. So o que sobrar fraco cai no\n      // aberturaRuim.\n      const pronto = corrigeAbertura(encaixado, blocks);\n      pronto.capa = limpaCapa(pronto.capa, pronto.title);\n      return pronto;\n    })\n    .filter(clip => {\n      const rejeita = (motivo) => {\n        rejeitados.push({ titulo: clip.title || '(sem titulo)', motivo });\n        return false;\n      };\n      if (!clip.hookAlinhado) return rejeita('hook nao existe na transcricao');\n      if (!clip.fechoAlinhado) return rejeita('fecho nao existe na transcricao');\n      if (clip.end_seconds <= clip.start_seconds) {\n        return rejeita('hook fica depois do fim do trecho');\n      }\n      const duration = clip.end_seconds - clip.start_seconds;\n      if (scoreOf(clip) < MIN_SCORE) return rejeita(`score too low (${clip.score})`);\n      if (duration < MIN_DURATION) return rejeita(`curto demais (${Math.round(duration)}s)`);\n      if (duration > MAX_DURATION) return rejeita(`longo demais (${Math.round(duration)}s)`);\n      if (!PILARES.has(String(clip.pillar || '').toLowerCase())) {\n        return rejeita(`fora de tema (pilar \"${clip.pillar || 'nenhum'}\")`);\n      }\n      const texto = textoDoIntervalo(blocks, clip.start_seconds - AD_MARGEM,\n                                     clip.end_seconds + AD_MARGEM);\n      if (temPublicidade(texto)) return rejeita('publicidade no trecho');\n      if (!HOOK_TYPES.has(String(clip.hook_type || '').toLowerCase())) {\n        return rejeita(`unknown hook type (\"${clip.hook_type || 'none'}\")`);\n      }\n      if (aberturaRuim(clip, blocks)) return rejeita('abertura solta ou no meio de frase');\n      if (isSensitive(clip)) return rejeita('tema sensivel');\n      return true;\n    });\n}\n\nconst rejeitados = [];\nconst blocks = buildBlocks();\nconst segmentos = buildSegmentos();\nconst halves = $input.all().map(item => parseClips(item.json.output, blocks));\n\n// Target 6 clips per video\n// Teto dinamico: o canal seguinte so pode produzir o que sobrou da cota do\n// dia - se o canal 1 ja gastou tudo, TARGET_CLIPS cai a 0 e o node abaixo\n// devolve o sentinela noClips em vez de gerar clipe que nao caberia no upload.\nconst COTA_UPLOADS = 6;\nconst sdCotaClips = $getWorkflowStaticData('global').cotaExecucao || {};\nconst jaFeitosClips = sdCotaClips.execId === $execution.id ? (sdCotaClips.uploads || 0) : 0;\nconst TARGET_CLIPS = Math.max(0, COTA_UPLOADS - jaFeitosClips);\n\nlet merged = [];\nlet i = 0;\nwhile (true) {\n  let addedAny = false;\n  for (const half of halves) {\n    if (i < half.length) {\n      merged.push(half[i]);\n      addedAny = true;\n    }\n  }\n  if (!addedAny) break;\n  i++;\n}\n\n// Overlap deduplication\n// Higher score first; a missing or invalid score counts as the middle value.\nconst rankOf = c => 5 - scoreOf(c);\nfunction overlapSeconds(a, b) {\n  return Math.max(0, Math.min(a.end_seconds, b.end_seconds) - Math.max(a.start_seconds, b.start_seconds));\n}\nfunction dedupeOverlapping(clips) {\n  const ranked = [...clips].sort((a, b) => rankOf(a) - rankOf(b));\n  const kept = [];\n  for (const clip of ranked) {\n    const dur = clip.end_seconds - clip.start_seconds;\n    const isDuplicate = kept.some(k => {\n      const overlap = overlapSeconds(clip, k);\n      return overlap > 0.5 * Math.min(dur, k.end_seconds - k.start_seconds);\n    });\n    if (!isDuplicate) kept.push(clip);\n  }\n  return kept;\n}\nmerged = dedupeOverlapping(merged);\n\n// Sort by score, best first\nmerged.sort((a, b) => rankOf(a) - rankOf(b));\n\n// Exact TARGET_CLIPS selection\nmerged = merged.slice(0, TARGET_CLIPS);\n\nlet videoId, videoTitle, channelId;\nconst atual = $('Trigger Video Especifico').isExecuted ? {} : ($getWorkflowStaticData('global').currentChannel || {});\nif (atual.videoId) {\n  videoId = atual.videoId;\n  videoTitle = atual.videoTitle;\n  channelId = atual.channelId;\n} else {\n  videoId = $('busca-video-manual').first().json.items[0].id;\n  videoTitle = $('busca-video-manual').first().json.items[0].snippet.title;\n  channelId = null;\n}\n\nif (merged.length === 0) {\n  return [{\n    json: {\n      noClips: true,\n      videoId,\n      videoTitle,\n      channelId,\n      runMode: $('Trigger Video Especifico').isExecuted ? 'manual' : 'scheduled',\n      rejeitados\n    }\n  }];\n}\n\n// Fixed publishing hours per day (server local time). Edit to taste.\nconst HORARIOS_PUBLICACAO = [8, 13, 20];\n\nconst staticData = $getWorkflowStaticData('global');\nconst agora = new Date();\n\nfunction primeiroSlotApos(data) {\n  for (const hora of HORARIOS_PUBLICACAO) {\n    const candidato = new Date(data);\n    candidato.setHours(hora, 0, 0, 0);\n    if (candidato > data) return candidato;\n  }\n  const amanha = new Date(data);\n  amanha.setDate(amanha.getDate() + 1);\n  amanha.setHours(HORARIOS_PUBLICACAO[0], 0, 0, 0);\n  return amanha;\n}\n\nfunction slotSeguinte(data) {\n  const idx = HORARIOS_PUBLICACAO.indexOf(data.getHours());\n  const proximo = new Date(data);\n  if (idx === -1 || idx === HORARIOS_PUBLICACAO.length - 1) {\n    proximo.setDate(proximo.getDate() + 1);\n    proximo.setHours(HORARIOS_PUBLICACAO[0], 0, 0, 0);\n  } else {\n    proximo.setHours(HORARIOS_PUBLICACAO[idx + 1], 0, 0, 0);\n  }\n  return proximo;\n}\n\nlet cursorSlot = staticData.nextPublishSlot ? new Date(staticData.nextPublishSlot) : null;\nif (!cursorSlot || isNaN(cursorSlot) || cursorSlot <= agora) cursorSlot = primeiroSlotApos(agora);\n\nfunction proximoHorario() {\n  const slot = new Date(cursorSlot);\n  cursorSlot = slotSeguinte(cursorSlot);\n  return slot.toISOString();\n}\n\nfunction validatedHookRange(clip) {\n  return { hook_start_seconds: clip.start_seconds, hook_end_seconds: clip.start_seconds };\n}\n\nfunction deriveTags(finalDescription, videoTitle) {\n  const hashtagWords = (finalDescription.match(/#(\\w+)/g) || []).map(h => h.slice(1));\n  return [...new Set([...hashtagWords, videoTitle, 'Shorts'])].filter(Boolean).slice(0, 10);\n}\n\nconst resultado = merged.map((clip, index) => {\n  const finalDescription = (clip.description || '').replace('[LINK]', `https://www.youtube.com/watch?v=${videoId}`);\n  return {\n    json: {\n      ...clip,\n      ...validatedHookRange(clip),\n      score: scoreOf(clip),\n      description: finalDescription,\n      tags: deriveTags(finalDescription, videoTitle),\n      videoId,\n      videoTitle,\n      channelId,\n      clipIndex: index + 1,\n      runMode: $('Trigger Video Especifico').isExecuted ? 'manual' : 'scheduled',\n      publishAt: proximoHorario(),\n      inputFile: `video_${videoId}.mp4`,\n      outputFile: `short_${videoId}_clip${index + 1}.mp4`,\n      finalFile: `final_short_${videoId}_${index + 1}.mp4`\n    }\n  };\n});\n\nstaticData.nextPublishSlot = cursorSlot.toISOString();\n\n// Motivo de cada rejeicao vai junto no primeiro item (ou no sentinela, acima),\n// pra dar pra medir depois quantos clipes morrem por tema, por publicidade ou\n// por duracao - sem precisar assistir nada.\nif (resultado.length > 0) resultado[0].json.rejeitados = rejeitados;\n\nreturn resultado;"
+      },
+      "position": [
+        896,
+        -336
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "afaa5f9c-9bc2-4584-9352-578284bbfb46",
+      "maxTries": 2,
+      "name": "detectar-pessoa",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"detect_face.py\" \"video_{{ $json.videoId }}.mp4\" {{ $json.start_seconds }} {{ $json.end_seconds }} {{ $json.hook_start_seconds }} {{ $json.hook_end_seconds }}"
+      },
+      "position": [
+        1568,
+        -96
+      ],
+      "retryOnFail": true,
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "c5620c2b-58a5-4d24-8f40-9133311bc172",
+      "name": "escrever-cortes",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"write_crop.py\" \"{{ $json.positionsFile }}\" \"crop_{{ $json.videoId }}_{{ $json.clipIndex }}.txt\""
+      },
+      "position": [
+        1856,
+        -96
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "12e7dace-27bc-4a84-8968-d40093a1cd16",
+      "name": "organiza-dados",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "jsCode": "const buffer = await this.helpers.getBinaryDataBuffer(0, 'data');\nconst text = buffer.toString('utf-8');\nconst result = JSON.parse(text.trim());\nconst prev = $('loop').item.json;\nconst avgX = Math.round(result.crop_w / 2);\n\nreturn [{\n  json: {\n    ...prev,\n    cropX: avgX,\n    cropW: result.crop_w,\n    frameH: result.frame_h,\n    positionsFile: result.positions_file\n  }\n}];\n"
+      },
+      "position": [
+        1712,
+        -96
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "dbfb29a9-a80b-4ee5-91ea-4fae36e40277",
+      "name": "corta-video",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"corta_video.py\" \"video_{{ $('loop').item.json.videoId }}.mp4\" \"crop_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.txt\" \"crop_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.pieces.json\" \"{{ $('loop').item.json.outputFile }}\""
+      },
+      "position": [
+        2000,
+        -96
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "c77485b2-13e2-4288-a964-bcf492ac2551",
+      "name": "gerar-legenda",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"extract_audio_pieces.py\" \"video_{{ $json.videoId }}.mp4\" {{ $json.start_seconds }} {{ $json.end_seconds }} {{ $json.hook_start_seconds }} {{ $json.hook_end_seconds }} \"clip_audio_{{ $json.videoId }}_{{ $json.clipIndex }}.wav\" && whisper \"clip_audio_{{ $json.videoId }}_{{ $json.clipIndex }}.wav\" --model medium --language en --word_timestamps True --max_line_width 1 --max_line_count 1 --output_format srt --output_dir \".\" && echo \"SRT_OK\""
+      },
+      "position": [
+        1776,
+        80
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "edcef261-db6a-4a4e-a366-7db136186587",
+      "name": "Merge",
+      "parameters": {},
+      "position": [
+        2128,
+        32
+      ],
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2
+    },
+    {
+      "id": "b56e5d78-66a4-40f4-a8a7-adf09778b840",
+      "name": "conversor-str-ass",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=ffmpeg -y -i \"clip_audio_nofiller_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.srt\" \"clip_audio_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.ass\" && echo \"ASS_OK\""
+      },
+      "position": [
+        2304,
+        -96
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "36b8bafe-78f6-408d-b236-395884dcf794",
+      "name": "configura-ass",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"fix_ass.py\" \"clip_audio_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.ass\" \"{{ $('loop').item.json.capa }}\""
+      },
+      "position": [
+        2448,
+        -96
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "638c7b12-ce1a-4748-b8d6-f97fe0851c0c",
+      "name": "queimar-legenda",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=ffmpeg -y -i \"short_nofiller_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.mp4\" -vf \"ass=filename='clip_audio_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.ass':fontsdir='fonts'\" -c:a copy \"final_short_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.mp4\" && echo \"LEGENDA_OK\""
+      },
+      "position": [
+        2592,
+        -96
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "5f8aabe5-35ca-4513-8f34-7da8172b3283",
+      "name": "Read/Write Files from Disk",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "fileSelector": "=final_short_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.mp4",
+        "options": {}
+      },
+      "position": [
+        2816,
+        -96
+      ],
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1
+    },
+    {
+      "disabled": true,
+      "id": "bf6c1085-10d3-4226-a300-7fe0220d45bd",
+      "name": "Upload a video",
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "categoryId": "27",
+        "operation": "upload",
+        "options": {
+          "defaultLanguage": "en",
+          "description": "={{ $('loop').item.json.hook }}\n\n{{ $('loop').item.json.description }} #shorts",
+          "license": "youtube",
+          "privacyStatus": "private",
+          "publishAt": "={{ $('loop').item.json.publishAt }}",
+          "tags": "={{ $('loop').item.json.tags.join(',') }}"
+        },
+        "regionCode": "US",
+        "resource": "video",
+        "title": "={{ $('loop').item.json.title }}"
+      },
+      "position": [
+        3056,
+        -64
+      ],
+      "type": "n8n-nodes-base.youTube",
+      "typeVersion": 1
+    },
+    {
+      "id": "38183873-4533-427b-b930-0c999815c672",
+      "name": "loop",
+      "parameters": {
+        "options": {
+          "reset": "={{ $json.clipIndex !== undefined && $json.error === undefined }}"
+        }
+      },
+      "position": [
+        1200,
+        -96
+      ],
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3
+    },
+    {
+      "id": "2740bed1-d16f-4aad-a4cb-ccc9ceeb7646",
+      "name": "limpar-arquivos",
+      "parameters": {
+        "command": "=python \"wf_helper.py\" clean \"{{ ($('video-e-novo').isExecuted ? $('video-e-novo').first().json.videoId : $('loop').item.json.videoId) }}\""
+      },
+      "position": [
+        1120,
+        -720
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "dde02a34-9f8a-4645-8acc-341c533acf34",
+      "name": "listar-chunks-audio",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "jsCode": "const stdout = ($input.first().json.stdout || '').trim();\nconst stderr = $input.first().json.stderr || '';\nconst lines = stdout.split(/\\r?\\n/).map(l => l.trim()).filter(Boolean);\nif (lines.length === 0) {\n  throw new Error(`extrai-audio nao gerou nenhum chunk de audio. stdout vazio. stderr: \"${stderr}\"`);\n}\nreturn lines.map((filePath, index) => ({ json: { filePath, chunkIndex: index } }));\n"
+      },
+      "position": [
+        320,
+        48
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "disabled": true,
+      "id": "bd17b72a-c08c-4a31-9dfc-bf496541d345",
+      "name": "upload-tiktok",
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "command": "=python \"upload_tiktok.py\" \"{{ $('loop').item.json.finalFile }}\" && python \"wf_helper.py\" show \"{{ $('loop').item.json.finalFile }}.upload_result.json\""
+      },
+      "position": [
+        2672,
+        288
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "2861c78d-c1c0-48d4-a1c1-cd5e675b9ec7",
+      "name": "monta-legenda-tiktok",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "jsCode": "const clip = $('loop').item.json;\nconst caption = `${clip.hook || ''} ${clip.description || ''}`.trim();\nreturn [{\n  json: {\n    ...clip,\n    tiktokCaptionB64: Buffer.from(caption, 'utf-8').toString('base64'),\n    tiktokTitleB64: Buffer.from(clip.title || '', 'utf-8').toString('base64')\n  }\n}];\n"
+      },
+      "position": [
+        2336,
+        288
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "74110bca-b765-4856-9bde-7753f03f2b2f",
+      "name": "merge-uploads",
+      "parameters": {},
+      "position": [
+        3280,
+        48
+      ],
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2
+    },
+    {
+      "id": "0403e75f-a68f-47b8-9a6b-c51579645b62",
+      "name": "escreve-md-tiktok",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"write_tiktok_caption_md.py\" \"{{ $('loop').item.json.videoId }}\" \"{{ $('loop').item.json.clipIndex }}\" \"{{ $json.tiktokTitleB64 }}\" \"{{ $json.tiktokCaptionB64 }}\" \"{{ $('loop').item.json.publishAt }}\" && python \"wf_helper.py\" show \"stdout_escreve-md-tiktok_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.txt\""
+      },
+      "position": [
+        2512,
+        288
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "1a2b3c4d-0005-4aaa-8000-000000000005",
+      "name": "parse-whisper-segments",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "jsCode": "const CHUNK_SECONDS = 1200; // must match extrai-audio's -segment_time\nconst items = $input.all();\nconst allSegments = [];\nitems.forEach((item, chunkIndex) => {\n  const stdout = item.json.stdout;\n  if (!stdout) {\n    throw new Error(`transcreve-audio (chunk ${chunkIndex}) nao retornou dados. stderr: \"${item.json.stderr || ''}\"`);\n  }\n\n  let transcription;\n  try {\n    transcription = JSON.parse(stdout);\n  } catch (e) {\n    throw new Error(`Falha ao parsear resposta da OpenAI no chunk ${chunkIndex}: ${e.message}. Resposta: ${stdout.slice(0, 500)}`);\n  }\n\n  if (transcription.error) {\n    throw new Error(`OpenAI retornou erro no chunk ${chunkIndex}: ${transcription.error.message}`);\n  }\n\n  const offset = chunkIndex * CHUNK_SECONDS;\n  for (const seg of transcription.segments || []) {\n    allSegments.push({ start: seg.start + offset, end: seg.end + offset, text: seg.text.trim() });\n  }\n});\n\nreturn [{ json: { allSegments, transcriptSource: 'whisper' } }];\n"
+      },
+      "position": [
+        112,
+        240
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "1a2b3c4d-0001-4aaa-8000-000000000001",
+      "name": "baixa-legenda",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=yt-dlp --write-subs --write-auto-sub --sub-lang en --sub-format vtt --skip-download -o \"legenda_{{ $('video-e-novo').item.json.videoId }}\" \"https://www.youtube.com/watch?v={{ $('video-e-novo').item.json.videoId }}\" || echo NO_SUBS"
+      },
+      "position": [
+        -288,
+        -128
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "1a2b3c4d-0004-4aaa-8000-000000000004",
+      "name": "parse-legenda-segments",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "jsCode": "const conteudo = $json.stdout || '';\nif (!conteudo.trim()) {\n  throw new Error('parse-legenda-segments: verifica-legenda nao devolveu conteudo');\n}\n\nconst TEMPO = /(\\d{2}):(\\d{2}):(\\d{2})[.,](\\d{3})\\s*-->\\s*(\\d{2}):(\\d{2}):(\\d{2})[.,](\\d{3})/;\nconst PALAVRA_TEMPO = /<(\\d{2}):(\\d{2}):(\\d{2})[.,](\\d{3})><c>([^<]*)<\\/c>/g;\nconst emSegundos = (h, m, s, ms) => (+h) * 3600 + (+m) * 60 + (+s) + (+ms) / 1000;\n\n// Passo 1: cues brutos (inicio, fim, linhas de texto nao vazias).\nconst cues = [];\nfor (const bloco of conteudo.replace(/\\r/g, '').split(/\\n\\s*\\n/)) {\n  const linhas = bloco.split('\\n');\n  const iTempo = linhas.findIndex(l => TEMPO.test(l));\n  if (iTempo === -1) continue;\n  const m = linhas[iTempo].match(TEMPO);\n  const textLines = linhas.slice(iTempo + 1).filter(l => l.trim() !== '');\n  cues.push({\n    start: emSegundos(m[1], m[2], m[3], m[4]),\n    end: emSegundos(m[5], m[6], m[7], m[8]),\n    textLines,\n  });\n}\n\nif (!cues.length) {\n  throw new Error('parse-legenda-segments: nenhum bloco de tempo valido no VTT. Inicio: '\n    + conteudo.slice(0, 200));\n}\n\n// Limpeza comum: colchetes ([upbeat music], [Applause]), marcador de troca de\n// fala (\">>\" ja decodificado, \"- \" no comeco), entidades HTML.\nfunction limpaTexto(s) {\n  let t = String(s || '')\n    .replace(/&amp;/g, '&').replace(/&quot;/g, '\"').replace(/&#39;/g, \"'\")\n    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ');\n  t = t.replace(/\\[[^\\]]*\\]/g, ' ');\n  t = t.replace(/>>/g, ' ');\n  t = t.replace(/^\\s*-\\s+/, '');\n  return t.replace(/\\s+/g, ' ').trim();\n}\n\n// Auto-legenda vem como janela rolante e repete a cauda do bloco anterior -\n// so importa pra legenda publicada (sem tags), que nao rola mas pode, em\n// tese, sobrepor. Mesma funcao do parser antigo.\nfunction tiraSobreposicao(anterior, novo) {\n  const a = anterior.trim().split(/\\s+/);\n  const n = novo.trim().split(/\\s+/);\n  const max = Math.min(a.length, n.length, 12);\n  for (let k = max; k > 0; k--) {\n    if (a.slice(-k).join(' ').toLowerCase() === n.slice(0, k).join(' ').toLowerCase()) {\n      return n.slice(k).join(' ');\n    }\n  }\n  return novo;\n}\n\nconst temTags = /<\\d{2}:\\d{2}:\\d{2}[.,]\\d{3}><c>/.test(conteudo);\n\n// Passo 2: palavras cruas com timestamp de inicio, em ordem cronologica.\nconst palavras = [];\n\nif (temTags) {\n  // Auto-legenda: descarta linha sem tag (repeticao rolante); na linha com\n  // tag, o trecho antes da primeira tag e a 1a palavra (tempo = inicio do\n  // cue), e cada <tempo><c> palavra</c> e uma palavra nova.\n  for (const cue of cues) {\n    const linhaTag = cue.textLines.find(l => l.includes('<'));\n    if (!linhaTag) continue; // cue sem palavra nova\n    const iPrimeiraTag = linhaTag.indexOf('<');\n    const primeira = limpaTexto(linhaTag.slice(0, iPrimeiraTag));\n    if (primeira) palavras.push({ start: cue.start, text: primeira });\n    PALAVRA_TEMPO.lastIndex = 0;\n    let mm;\n    while ((mm = PALAVRA_TEMPO.exec(linhaTag))) {\n      const texto = limpaTexto(mm[5]);\n      if (texto) {\n        palavras.push({ start: emSegundos(mm[1], mm[2], mm[3], mm[4]), text: texto });\n      }\n    }\n  }\n} else {\n  // Legenda publicada: tira sobreposicao cue-a-cue (como o parser antigo),\n  // limpa, e distribui as palavras linearmente no intervalo do cue pela\n  // posicao de caractere (palavra maior ocupa fatia maior do cue).\n  let anterior = '';\n  cues.forEach((cue, idx) => {\n    const textoCru = cue.textLines.join(' ').replace(/\\s+/g, ' ').trim();\n    const parte = idx > 0 ? tiraSobreposicao(anterior, textoCru) : textoCru;\n    anterior = textoCru;\n    const limpo = limpaTexto(parte);\n    if (!limpo) return;\n    const ws = limpo.split(' ').filter(Boolean);\n    const totalChars = ws.reduce((a, w) => a + w.length, 0) + (ws.length - 1);\n    const dur = cue.end - cue.start;\n    let acc = 0;\n    for (const w of ws) {\n      const t = cue.start + (totalChars > 0 ? dur * (acc / totalChars) : 0);\n      palavras.push({ start: t, text: w });\n      acc += w.length + 1;\n    }\n  });\n}\n\nif (!palavras.length) {\n  throw new Error('parse-legenda-segments: nenhuma palavra valida extraida do VTT');\n}\n\n// Passo 2b: descarta engasgo (\"uh\", \"um\", \"hmm\"...). Compara o token inteiro\n// normalizado (minusculo, sem pontuacao) - \"ah-ha\" ou \"um\" dentro de outra\n// palavra nao casam. Se a palavra descartada carregava pontuacao final e a\n// palavra anterior sobrevivente nao tinha nenhuma, a pontuacao migra pra ela\n// (nao pode sumir a virgula/ponto que fechava a frase).\nconst ENGASGOS = new Set(['uh', 'um', 'umm', 'uhm', 'hmm', 'mm', 'mhm', 'ah', 'er', 'erm']);\nfunction normalizaToken(s) {\n  return String(s || '').toLowerCase().replace(/[^a-z]/g, '');\n}\nconst palavrasFiltradas = [];\nfor (const w of palavras) {\n  if (ENGASGOS.has(normalizaToken(w.text))) {\n    const pontuacaoFinal = (w.text.match(/[.,!?;:]+$/) || [''])[0];\n    const anteriorSobrevivente = palavrasFiltradas[palavrasFiltradas.length - 1];\n    if (pontuacaoFinal && anteriorSobrevivente && !/[.,!?;:]$/.test(anteriorSobrevivente.text)) {\n      anteriorSobrevivente.text += pontuacaoFinal;\n    }\n    continue;\n  }\n  palavrasFiltradas.push(w);\n}\npalavras.length = 0;\npalavras.push(...palavrasFiltradas);\n\nif (!palavras.length) {\n  throw new Error('parse-legenda-segments: nenhuma palavra sobrou depois de descartar engasgos');\n}\n\n// Garante nao-decrescente (jitter de cue rolante) antes de calcular fim.\nfor (let i = 1; i < palavras.length; i++) {\n  if (palavras[i].start < palavras[i - 1].start) palavras[i].start = palavras[i - 1].start;\n}\n\n// Passo 3: fim de cada palavra = inicio da proxima, limitado a +1.0s (musica\n// ou silencio longo nao entra no fim da frase). Ultima palavra: +0.5s.\nfor (let i = 0; i < palavras.length; i++) {\n  const proxima = palavras[i + 1];\n  palavras[i].end = proxima\n    ? Math.max(palavras[i].start + 0.05, Math.min(proxima.start, palavras[i].start + 1.0))\n    : palavras[i].start + 0.5;\n}\n\n// Passo 4: segmentacao por pontuacao, imitando o corte de frase do Whisper.\nconst FIM_FRASE = /[.!?][\"')\\]]?$/;\nconst FIM_FRACO = /[,;:]$/;\nconst MIN_PALAVRAS_FRACO = 6;\nconst MAX_PALAVRAS_SEGMENTO = 18;\nconst PAUSA_MIN_MAIUSCULA = 0.35;\n\nconst allSegments = [];\nlet cur = [];\nfunction fechaSegmento() {\n  if (!cur.length) return;\n  allSegments.push({\n    start: cur[0].start,\n    end: cur[cur.length - 1].end,\n    text: cur.map(w => w.text).join(' '),\n  });\n  cur = [];\n}\nconst PRONOME_I = /^I['’]|^I$/;\nlet anteriorPalavra = null;\nfor (const w of palavras) {\n  if (temTags && cur.length >= MIN_PALAVRAS_FRACO && /^[A-Z]/.test(w.text) && !PRONOME_I.test(w.text)) {\n    const pausa = anteriorPalavra ? (w.start - anteriorPalavra.start) : Infinity;\n    const pontuacaoFraca = anteriorPalavra && FIM_FRACO.test(anteriorPalavra.text);\n    if (pausa >= PAUSA_MIN_MAIUSCULA || pontuacaoFraca) fechaSegmento();\n  }\n  cur.push(w);\n  anteriorPalavra = w;\n  if (FIM_FRASE.test(w.text)) { fechaSegmento(); continue; }\n  if (FIM_FRACO.test(w.text) && cur.length >= MIN_PALAVRAS_FRACO) { fechaSegmento(); continue; }\n  if (cur.length >= MAX_PALAVRAS_SEGMENTO) { fechaSegmento(); continue; }\n}\nfechaSegmento();\n\nreturn [{ json: { allSegments, transcriptSource: 'youtube-captions' } }];\n"
+      },
+      "position": [
+        80,
+        -112
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "1a2b3c4d-0002-4aaa-8000-000000000002",
+      "name": "verifica-legenda",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"wf_helper.py\" show \"legenda_{{ $('video-e-novo').item.json.videoId }}.en.vtt\" NOLEGENDA"
+      },
+      "position": [
+        -144,
+        -128
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "1a2b3c4d-0003-4aaa-8000-000000000003",
+      "name": "tem-legenda",
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "cond-tem-legenda",
+              "leftValue": "={{ $json.stdout.trim() }}",
+              "operator": {
+                "operation": "notEquals",
+                "type": "string"
+              },
+              "rightValue": "NOLEGENDA"
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          }
+        },
+        "options": {}
+      },
+      "position": [
+        -96,
+        112
+      ],
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2
+    },
+    {
+      "id": "2b3c4d5e-0007-4bbb-9000-000000000007",
+      "name": "loop-ai-agent",
+      "parameters": {
+        "options": {
+          "reset": "={{ $json.output === undefined }}"
+        }
+      },
+      "position": [
+        736,
+        -320
+      ],
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3
+    },
+    {
+      "id": "2b3c4d5e-0008-4bbb-9000-000000000008",
+      "name": "espera-rate-limit",
+      "parameters": {
+        "amount": 64
+      },
+      "position": [
+        896,
+        272
+      ],
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "webhookId": "a8f8dce1-eb4f-4ac7-becf-fbe1b96d5a43"
+    },
+    {
+      "id": "a5c5897d-e22f-4287-b63e-abcfcb8f4e21",
+      "name": "le-summary-detectar-pessoa",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "fileSelector": "=summary_{{ $('loop').item.json.videoId }}.txt",
+        "options": {}
+      },
+      "position": [
+        1584,
+        384
+      ],
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1
+    },
+    {
+      "id": "dcd628f0-1ab1-4184-bcd2-a0a778f767ee",
+      "name": "cortar-engasgos",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"cut_fillers.py\" \"{{ $('loop').item.json.outputFile }}\" \"clip_audio_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.srt\" \"short_nofiller_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.mp4\" \"clip_audio_nofiller_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.srt\""
+      },
+      "position": [
+        2256,
+        32
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "4f65c28b-7c43-48e8-afd9-7b148ac21fe8",
+      "name": "monta-legenda-instagram",
+      "parameters": {
+        "jsCode": "const clip = $('loop').item.json;\nconst caption = `${clip.title || ''}\\n\\n${clip.description || ''}`.trim();\nreturn [{ json: { ...clip, instagramCaptionB64: Buffer.from(caption, 'utf-8').toString('base64') } }];\n"
+      },
+      "position": [
+        2336,
+        448
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "disabled": false,
+      "id": "855646b5-0935-4cd8-a64a-ac9eed30129f",
+      "name": "upload-instagram",
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "command": "=python \"enfileira_instagram.py\" \"{{ $('loop').item.json.finalFile }}\" \"{{ $('loop').item.json.publishAt }}\" \"{{ $('loop').item.json.videoId }}\" {{ $('loop').item.json.clipIndex }} \"{{ $json.instagramCaptionB64 }}\""
+      },
+      "position": [
+        2672,
+        448
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "ea20126d-5ec0-4785-9b9e-af025ea803aa",
+      "name": "merge-final",
+      "parameters": {},
+      "position": [
+        3520,
+        208
+      ],
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2
+    },
+    {
+      "id": "9f2c75a7-3ca8-476b-9f29-e51608d52f19",
+      "name": "loop-canais",
+      "parameters": {
+        "options": {}
+      },
+      "position": [
+        -368,
+        -352
+      ],
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3
+    },
+    {
+      "id": "eb1f82a7-e519-463b-a684-a83151cb03b1",
+      "name": "video-e-novo",
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "cond-video-novo",
+              "leftValue": "={{ $json.isNew }}",
+              "operator": {
+                "operation": "equals",
+                "type": "boolean"
+              },
+              "rightValue": true
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          }
+        },
+        "options": {}
+      },
+      "position": [
+        176,
+        -352
+      ],
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2
+    },
+    {
+      "id": "4878229b-ec4b-41a5-8787-86532a007a96",
+      "name": "marca-processado",
+      "parameters": {
+        "jsCode": "const isManual = Boolean($('Trigger Video Especifico').isExecuted);\n\nif (isManual) {\n  return [{ json: { isManual: true, marked: false } }];\n}\n\n// In a scheduled run, safely obtain channelId and videoId from escolhe-episodio (or separar-clips)\nlet channelId = null;\nlet videoId = null;\n\ntry {\n  const ep = $('escolhe-episodio').first().json;\n  channelId = ep.channelId;\n  videoId = ep.videoId;\n} catch (e0) {\n  try {\n    const videoData = $('escolhe-episodio').first().json;\n    channelId = videoData.channelId;\n    videoId = videoData.videoId;\n  } catch (e) {\n    try {\n      const clip = $('separar-clips').first().json;\n      channelId = clip.channelId;\n      videoId = clip.videoId;\n    } catch (err) {}\n  }\n}\n\nif (channelId && videoId) {\n  const staticData = $getWorkflowStaticData('global');\n  // legacy: latest video per channel\n  if (!staticData.lastVideoIdByChannel) staticData.lastVideoIdByChannel = {};\n  staticData.lastVideoIdByChannel[channelId] = videoId;\n  // archive mode: list of everything already processed, so\n  // `junta-candidatos` can skip it.\n  if (!Array.isArray(staticData.acervoProcessado)) staticData.acervoProcessado = [];\n  if (!staticData.acervoProcessado.includes(videoId)) {\n    staticData.acervoProcessado.push(videoId);\n  }\n\n  let clipes = 0;\n  try { clipes = $('separar-clips').all().filter(i => i.json && !i.json.noClips && i.json.clipIndex).length; } catch (e) {}\n  const c = staticData.cotaExecucao || {};\n  staticData.cotaExecucao = { execId: $execution.id, uploads: (c.execId === $execution.id ? (c.uploads || 0) : 0) + clipes };\n  if (clipes > 0 && staticData.rodadaDoDia && staticData.rodadaDoDia.execId === $execution.id) {\n    staticData.rodadaDoDia.concluida = true;\n  }\n\n  return [{ json: { isManual: false, channelId, videoId, marked: true, clipes, cotaExecucao: staticData.cotaExecucao } }];\n}\n\nreturn [{ json: { isManual: false, channelId, videoId, marked: false } }];"
+      },
+      "position": [
+        1424,
+        -672
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "disabled": false,
+      "id": "c586e1f1-52e7-4e7d-93d6-4b01ea0bbd8a",
+      "name": "Trigger Video Especifico",
+      "parameters": {},
+      "position": [
+        -704,
+        -944
+      ],
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1
+    },
+    {
+      "id": "a151b6b7-c2ad-46d0-b1b6-1a1b6adfef51",
+      "name": "link-video-manual",
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "9bc83794-de18-4ee3-b750-01c7e7890e3e",
+              "name": "youtube_url",
+              "type": "string",
+              "value": ""
+            }
+          ]
+        },
+        "options": {}
+      },
+      "position": [
+        -496,
+        -944
+      ],
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4
+    },
+    {
+      "id": "17792003-d9c6-469a-90ae-72f0d5d6e28a",
+      "name": "busca-video-manual",
+      "parameters": {
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "youTubeOAuth2Api",
+        "options": {},
+        "url": "=https://www.googleapis.com/youtube/v3/videos?id={{ $json.youtube_url.match(/(?:v=|youtu\\.be\\/|shorts\\/|embed\\/)([a-zA-Z0-9_-]{11})/) ? $json.youtube_url.match(/(?:v=|youtu\\.be\\/|shorts\\/|embed\\/)([a-zA-Z0-9_-]{11})/)[1] : $json.youtube_url.trim() }}&part=snippet,id"
+      },
+      "position": [
+        -304,
+        -944
+      ],
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5
+    },
+    {
+      "id": "794c2251-e157-43e4-bf06-626178965039",
+      "name": "baixa-video-manual",
+      "parameters": {
+        "command": "=yt-dlp --js-runtimes deno --remote-components ejs:github --newline --socket-timeout 30 --retries 10 --fragment-retries 10 -f \"bestvideo[ext=mp4][vcodec^=avc1]+bestaudio[ext=m4a]/bestvideo[ext=mp4]+bestaudio[ext=m4a]/mp4\" -o \"video_{{ $('busca-video-manual').item.json.items[0].id }}.mp4\" \"https://www.youtube.com/watch?v={{ $('busca-video-manual').item.json.items[0].id }}\" && echo \"OK\""
+      },
+      "position": [
+        -96,
+        -944
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "b3f0d920-1dba-4139-be52-0f3698a9e757",
+      "name": "extrai-audio-manual",
+      "parameters": {
+        "command": "=ffmpeg -y -i \"video_{{ $('busca-video-manual').item.json.items[0].id }}.mp4\" -vn -acodec libmp3lame -ac 1 -ar 16000 -ab 64k -f segment -segment_time 1200 -reset_timestamps 1 \"audio_{{ $('busca-video-manual').item.json.items[0].id }}_%03d.mp3\" && python \"wf_helper.py\" list \"audio_{{ $('busca-video-manual').item.json.items[0].id }}_*.mp3\""
+      },
+      "position": [
+        112,
+        -944
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "2de98064-768c-4fbf-b80f-5c941b618bec",
+      "name": "continua-loop-canais",
+      "parameters": {
+        "conditions": {
+          "combinator": "or",
+          "conditions": [
+            {
+              "id": "cond-is-manual",
+              "leftValue": "={{ $('Trigger Video Especifico').isExecuted }}",
+              "operator": {
+                "operation": "equals",
+                "type": "boolean"
+              },
+              "rightValue": true
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          }
+        },
+        "options": {}
+      },
+      "position": [
+        1664,
+        -672
+      ],
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2
+    },
+    {
+      "id": "63957537-06f8-4d09-8e06-cf098a2b140e",
+      "name": "valida-link-manual",
+      "parameters": {
+        "jsCode": "const url = ($json.youtube_url || '').trim();\nif (!url) {\n  throw new Error('Trigger Video Especifico: campo youtube_url esta vazio. Preencha o link antes de executar.');\n}\nconst looksValid = /(?:v=|youtu\\.be\\/|shorts\\/|embed\\/)[a-zA-Z0-9_-]{11}/.test(url) || /^[a-zA-Z0-9_-]{11}$/.test(url);\nif (!looksValid) {\n  throw new Error(`Trigger Video Especifico: \"${url}\" nao parece um link ou ID de video do YouTube valido.`);\n}\nreturn [{ json: { youtube_url: url } }];"
+      },
+      "position": [
+        -400,
+        -944
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "5344420f-62d8-4314-b053-beef934c2505",
+      "name": "gate-instagram",
+      "parameters": {
+        "jsCode": "// Instagram only receives clips scheduled for these hours (server local time).\n// Edit the list to match your schedule; the default empty list sends nothing.\nconst HORAS_INSTAGRAM = [];  // opt-in: e.g. [13, 20] to queue clips scheduled at 13:00 and 20:00\nconst clip = $('loop').item.json;\nconst p = clip.publishAt ? new Date(clip.publishAt) : null;\nconst hora = p ? p.getHours() : null;\nconst igSkip = !p || !HORAS_INSTAGRAM.includes(hora);\nreturn [{ json: { igSkip, igTargetTime: igSkip ? null : clip.publishAt } }];\n"
+      },
+      "position": [
+        2336,
+        624
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "5cc0b281-7778-4e79-a96c-887bfdb989a7",
+      "name": "if-instagram-should-post",
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "cond-ig-skip",
+              "leftValue": "={{ $json.igSkip }}",
+              "operator": {
+                "operation": "equals",
+                "type": "boolean"
+              },
+              "rightValue": true
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          }
+        },
+        "options": {}
+      },
+      "position": [
+        2480,
+        624
+      ],
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2
+    },
+    {
+      "id": "e7a81ccb-acc1-4b54-88ec-aabe20a5c04c",
+      "name": "roteia-publicacao",
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "cond-runmode-manual",
+              "leftValue": "={{ $('loop').item.json.runMode }}",
+              "operator": {
+                "operation": "equals",
+                "type": "string"
+              },
+              "rightValue": "manual"
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          }
+        },
+        "options": {}
+      },
+      "position": [
+        2800,
+        -368
+      ],
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2
+    },
+    {
+      "id": "057d41d5-9292-4fe1-b19b-005e59f171da",
+      "name": "monta-metadados-manual",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "jsCode": "const clip = $('loop').item.json;\nconst meta = {\n  videoId: clip.videoId,\n  videoTitle: clip.videoTitle,\n  clipIndex: clip.clipIndex,\n  title: clip.title,\n  hook: clip.hook,\n  description: clip.description,\n  tags: clip.tags,\n  score: clip.score,\n  start_seconds: clip.start_seconds,\n  end_seconds: clip.end_seconds,\n  hook_start_seconds: clip.hook_start_seconds,\n  hook_end_seconds: clip.hook_end_seconds\n};\nreturn [{ json: { ...clip, manualMetaB64: Buffer.from(JSON.stringify(meta, null, 2), 'utf-8').toString('base64') } }];\n"
+      },
+      "position": [
+        3040,
+        -240
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "77026232-d4a3-461d-a4af-ac79221f3787",
+      "name": "salva-clipe-manual",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"save_clip_manual.py\" \"{{ $('loop').item.json.videoId }}\" \"{{ $('loop').item.json.clipIndex }}\" \"{{ $json.manualMetaB64 }}\" && python \"wf_helper.py\" show \"stdout_salva-clipe-manual_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.txt\""
+      },
+      "position": [
+        3264,
+        -240
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "2fe1af0b-d5dd-44b1-b37a-34a168445979",
+      "name": "salva-tiktok-agendar",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "command": "=python \"save_clip_tiktok.py\" \"{{ $('loop').item.json.videoId }}\" \"{{ $('loop').item.json.clipIndex }}\" && python \"wf_helper.py\" show \"stdout_salva-tiktok-agendar_{{ $('loop').item.json.videoId }}_{{ $('loop').item.json.clipIndex }}.txt\""
+      },
+      "position": [
+        2880,
+        384
+      ],
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1
+    },
+    {
+      "id": "4a1afce8-d204-4d93-8779-f4792c7f09a4",
+      "name": "le-identidade-canal",
+      "parameters": {
+        "jsCode": "return [{ json: $getWorkflowStaticData('global').currentChannel }];"
+      },
+      "position": [
+        -104,
+        0
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "81cd9bc4-064b-4a18-9241-902c0144221a",
+      "name": "tem-clipes",
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "cond-tem-clipes",
+              "leftValue": "={{ $json.noClips }}",
+              "operator": {
+                "operation": "equals",
+                "type": "boolean"
+              },
+              "rightValue": true
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 1
+          }
+        },
+        "options": {}
+      },
+      "position": [
+        1040,
+        -336
+      ],
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2
+    },
+    {
+      "disabled": true,
+      "id": "dfb31541-cd66-4141-8285-8dba2b8b9adb",
+      "name": "Trigger Acervo",
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "expression": "0 9 2-30/2 * *",
+              "field": "cronExpression"
+            }
+          ]
+        }
+      },
+      "position": [
+        -1168,
+        -560
+      ],
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.3
+    },
+    {
+      "id": "182b3b1f-e401-4634-b689-4e225bec0c60",
+      "name": "canais-acervo",
+      "parameters": {
+        "jsCode": "// The list rotates daily so that every channel gets to go first (the first\n// channel consumes the day's upload quota).\n// EDIT ME. Channels to watch (made-up examples). Use only channels whose\n// content you own or have written permission to reuse.\nconst lista = [\n  { channelId: 'UC_REPLACE_WITH_CHANNEL_ID_1', channelName: 'Example Podcast One', hostName: 'Example Host One' },\n  { channelId: 'UC_REPLACE_WITH_CHANNEL_ID_2', channelName: 'Example Podcast Two', hostName: 'Example Host Two' },\n];\nconst sd = $getWorkflowStaticData('global');\nconst hoje = new Date().toLocaleDateString('sv-SE', { timeZone: 'UTC' });\nlet corpo = {};\ntry { corpo = ($input.first().json || {}).body || {}; } catch (e) {}\nconst r = sd.rodadaDoDia;\nconst minutos = r && r.inicio ? (Date.now() - Date.parse(r.inicio)) / 60000 : Infinity;\nif (r && r.data === hoje && (r.concluida || minutos < 90) && !corpo.forcar) {\n  return [];\n}\nsd.rodadaDoDia = { data: hoje, execId: $execution.id, inicio: new Date().toISOString(), concluida: false };\n\nconst giro = Math.floor(Date.now() / 86400000) % lista.length;\nreturn lista.slice(giro).concat(lista.slice(0, giro)).map(c => ({ json: c }));\n"
+      },
+      "position": [
+        -944,
+        -560
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "0cf9d858-5ffc-4689-8011-24ceb01532c4",
+      "maxTries": 3,
+      "name": "busca-acervo",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "youTubeOAuth2Api",
+        "options": {},
+        "url": "=https://www.googleapis.com/youtube/v3/search?channelId={{ $json.channelId }}&part=snippet,id&order=viewCount&maxResults=50&type=video&videoDuration=long"
+      },
+      "position": [
+        -720,
+        -560
+      ],
+      "retryOnFail": true,
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "f6ad8515-1f45-4857-a3ac-bceb93d9200d",
+      "name": "junta-candidatos",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "jsCode": "// Joins the search answers (one per channel), drops what was already processed\n// e deixa os melhores de cada canal pra pedir estatistica de uma vez so.\n// `search.list` NAO devolve views nem duracao - so a ordem. Por isso o proximo\n// node busca `videos.list`, que devolve as duas coisas por 1 unidade de cota.\nconst POR_CANAL = 50;\n\nconst staticData = $getWorkflowStaticData('global');\nconst processados = new Set(staticData.acervoProcessado || []);\n\nconst candidatos = [];\nfor (const item of $input.all()) {\n  const canal = $('canais-acervo').all()\n    .map(c => c.json)\n    .find(c => (item.json.items || []).some(v => v.snippet && v.snippet.channelId === c.channelId));\n  for (const v of item.json.items || []) {\n    const id = v.id && v.id.videoId;\n    if (!id || processados.has(id)) continue;\n    const doCanal = candidatos.filter(c => c.channelId === (v.snippet.channelId));\n    if (doCanal.length >= POR_CANAL) continue;\n    candidatos.push({\n      videoId: id,\n      channelId: v.snippet.channelId,\n      channelName: (canal && canal.channelName) || v.snippet.channelTitle,\n      hostName: (canal && canal.hostName) || v.snippet.channelTitle,\n      videoTitle: v.snippet.title,\n    });\n  }\n}\n\nif (candidatos.length === 0) {\n  throw new Error('acervo esgotado: nenhum episodio nao processado nos canais configurados');\n}\n\nreturn [{ json: { candidatos, ids: candidatos.map(c => c.videoId).join(',') } }];"
+      },
+      "position": [
+        -496,
+        -560
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    },
+    {
+      "id": "6cb3a70e-532c-459d-930d-e5d7905cde95",
+      "maxTries": 3,
+      "name": "detalhes-episodios",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "youTubeOAuth2Api",
+        "options": {},
+        "url": "=https://www.googleapis.com/youtube/v3/videos?part=statistics,contentDetails&id={{ $json.ids }}"
+      },
+      "position": [
+        -272,
+        -560
+      ],
+      "retryOnFail": true,
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "eee232ef-eef0-43db-9de8-568be5d62a36",
+      "name": "escolhe-episodio",
+      "onError": "continueErrorOutput",
+      "parameters": {
+        "jsCode": "const MIN_MINUTOS = 120;\n\nconst MAX_MINUTOS = 150;\n\nconst TEMA_BOM = /\\b(discipline|habit|routine|mindset|purpose|meaning|identity|resilien|strength|willpower|grit|motivation|procrastinat|focus|attention|confidence|masculin|manhood|father|dating|relationship|marriage|divorce|lonel|friendship|sex|anxiety|depress|addict|alcohol|drug|trauma|therapy|burnout|emotion|stress|sleep|train|fitness|muscle|nutrition|diet|longevity|testosterone|dopamine|brain|health|money|invest|wealth|rich|poor|debt|financial|crash|market|recession|economy|business|entrepreneur|startup|career|work|productivity|success|failure|ai\\b|artificial intelligence|technology|future|god|faith|death|regret|philosophy|stoic|happiness|life)/i;\nconst TEMA_RUIM = /\\b(news roundup|weekly roundup|reacts?\\b|reaction|tier list|q&a|ama\\b|live stream|livestream|highlights|best of \\d|compilation|full episode replay|trailer|announcement|debate|ww3|world war|war|election|politic\\w*|president|geopolit\\w*)\\b/i;\n\nconst COTA_UPLOADS = 6;  // videos.insert custa 1600 das 10.000 unidades/dia\nconst sdCota = $getWorkflowStaticData('global');\nconst cota = sdCota.cotaExecucao || {};\nconst jaFeitos = cota.execId === $execution.id ? (cota.uploads || 0) : 0;\nif (jaFeitos >= COTA_UPLOADS) {\n  return [{ json: { isNew: false, origem: 'acervo', motivo: `cota do dia atingida (${jaFeitos} uploads nesta execucao)` } }];\n}\n\nfunction segundosISO(iso) {\n  const m = /P(?:(\\d+)D)?T(?:(\\d+)H)?(?:(\\d+)M)?(?:(\\d+)S)?/.exec(iso || '');\n  if (!m) return 0;\n  return (+m[1] || 0) * 86400 + (+m[2] || 0) * 3600 + (+m[3] || 0) * 60 + (+m[4] || 0);\n}\n\nconst meta = {};\nfor (const v of ($json.items || [])) {\n  meta[v.id] = {\n    views: parseInt((v.statistics && v.statistics.viewCount) || '0', 10),\n    duracao: segundosISO(v.contentDetails && v.contentDetails.duration),\n  };\n}\n\nconst candidatos = $('junta-candidatos').first().json.candidatos;\nconst descartados = [];\nconst validos = [];\n\nfor (const c of candidatos) {\n  const m = meta[c.videoId] || { views: 0, duracao: 0 };\n  const min = Math.round(m.duracao / 60);\n  if (m.duracao < MIN_MINUTOS * 60) {\n    descartados.push({ titulo: c.videoTitle, motivo: `curto (${min}min)` });\n    continue;\n  }\n  if (m.duracao > MAX_MINUTOS * 60) {\n    descartados.push({ titulo: c.videoTitle, motivo: `longo demais (${min}min)` });\n    continue;\n  }\n  if (TEMA_RUIM.test(c.videoTitle)) {\n    descartados.push({ titulo: c.videoTitle, motivo: 'formato fora (roundup/reacao/compilado)' });\n    continue;\n  }\n  // Tema NAO barra aqui - so pontua. Barrar por titulo custa o episodio inteiro\n  // quando erra, e titulo e curto demais pra decidir tema com seguranca.\n  validos.push({ ...c, views: m.views, duracaoMin: min, noTema: TEMA_BOM.test(c.videoTitle) });\n}\n\nif (validos.length === 0) {\n  throw new Error('nenhum candidato passou em duracao/formato. descartados: ' +\n                  JSON.stringify(descartados.slice(0, 10)));\n}\n\nvalidos.sort((a, b) => (b.noTema - a.noTema) || (b.views - a.views));\nconst escolhido = validos[0];\n\n// The rest of the pipeline reads the channel identity from here.\n// `le-identidade-canal`, `organiza-transcricao` and `extrai-audio` depend on it.\nconst sd = $getWorkflowStaticData('global');\nsd.currentChannel = {\n  channelId: escolhido.channelId,\n  videoId: escolhido.videoId,\n  videoTitle: escolhido.videoTitle,\n  channelName: escolhido.channelName,\n  hostName: escolhido.hostName,\n};\n\nreturn [{\n  json: {\n    isNew: true,\n    channelId: escolhido.channelId,\n    videoId: escolhido.videoId,\n    videoTitle: escolhido.videoTitle,\n    views: escolhido.views,\n    duracaoMin: escolhido.duracaoMin,\n    origem: 'acervo',\n    candidatosAvaliados: candidatos.length,\n    descartados: descartados.slice(0, 15),\n  }\n}];"
+      },
+      "position": [
+        -48,
+        -560
+      ],
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2
+    }
+  ],
+  "settings": {
+    "availableInMCP": false,
+    "binaryMode": "separate",
+    "executionOrder": "v1",
+    "executionTimeout": 10800,
+    "timezone": "UTC"
+  }
+}

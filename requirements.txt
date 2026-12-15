@@ -1,0 +1,13 @@
+# Face tracking (detect_face.py)
+opencv-python>=4.8
+mediapipe>=0.10
+numpy
+# Subtitle cover box measurement (fix_ass.py)
+Pillow
+# Instagram / Cloudflare R2 queue (upload_instagram.py, enfileira_instagram.py)
+boto3
+# Local subtitle transcription: provides the `whisper` command used by the
+# "gerar-legenda" node. Pulls in PyTorch (large download).
+openai-whisper
+# Download of the source video (the workflow calls the `yt-dlp` command)
+yt-dlp

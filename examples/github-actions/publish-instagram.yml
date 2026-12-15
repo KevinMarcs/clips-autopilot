@@ -1,0 +1,35 @@
+name: Publish queued clips to Instagram and Facebook
+
+on:
+  schedule:
+    # Every 15 minutes. GitHub Actions delays or skips fixed times, so the
+    # publisher polls often. It only posts items whose time has passed (within an
+    # 8 hour window) and never repeats one (it moves it to published/), so frequent
+    # polling does not duplicate; a run with nothing due takes about 20 s.
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+# Copy this file to .github/workflows/ in YOUR OWN repository to use it.
+# The guard below keeps forks from running it: replace OWNER/REPO.
+permissions:
+  contents: read
+
+jobs:
+  publicar:
+    if: github.repository == 'OWNER/REPO'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install "boto3==1.45.0"
+      - run: python scripts/publica_instagram_nuvem.py
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
