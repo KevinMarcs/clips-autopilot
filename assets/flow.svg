@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-labelledby="t d">
+  <title id="t">clips-autopilot pipeline</title>
+  <desc id="d">Six steps from a long video to published clips: download and extract audio, transcribe, pick moments with an LLM, track the face and cut to 9:16, burn captions, then publish or stage the clips.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#64748b"/>
+    </marker>
+    <style>
+      .box{fill:#0f172a;stroke:#334155;stroke-width:2}
+      .num{font:700 15px "Segoe UI",Helvetica,Arial,sans-serif;fill:#2dd4bf}
+      .ttl{font:700 20px "Segoe UI",Helvetica,Arial,sans-serif;fill:#f8fafc}
+      .sub{font:15px "Segoe UI",Helvetica,Arial,sans-serif;fill:#94a3b8}
+      .cap{font:14px "Segoe UI",Helvetica,Arial,sans-serif;fill:#cbd5e1}
+    </style>
+  </defs>
+  <rect width="1200" height="430" rx="24" fill="#020617"/>
+
+  <rect class="box" x="40"  y="40" width="170" height="118" rx="14"/>
+  <text class="num" x="58" y="68">1</text><text class="ttl" x="58" y="96">Source</text>
+  <text class="sub" x="58" y="120">yt-dlp download,</text><text class="sub" x="58" y="140">20-min audio chunks</text>
+
+  <rect class="box" x="250" y="40" width="170" height="118" rx="14"/>
+  <text class="num" x="268" y="68">2</text><text class="ttl" x="268" y="96">Transcribe</text>
+  <text class="sub" x="268" y="120">Whisper API,</text><text class="sub" x="268" y="140">cached per chunk</text>
+
+  <rect class="box" x="460" y="40" width="170" height="118" rx="14"/>
+  <text class="num" x="478" y="68">3</text><text class="ttl" x="478" y="96">Pick moments</text>
+  <text class="sub" x="478" y="120">LLM agent + code</text><text class="sub" x="478" y="140">backstop rules</text>
+
+  <rect class="box" x="670" y="40" width="170" height="118" rx="14"/>
+  <text class="num" x="688" y="68">4</text><text class="ttl" x="688" y="96">Cut to 9:16</text>
+  <text class="sub" x="688" y="120">face tracking,</text><text class="sub" x="688" y="140">ffmpeg crop</text>
+
+  <rect class="box" x="880" y="40" width="170" height="118" rx="14"/>
+  <text class="num" x="898" y="68">5</text><text class="ttl" x="898" y="96">Captions</text>
+  <text class="sub" x="898" y="120">word timing,</text><text class="sub" x="898" y="140">burned in (ASS)</text>
+
+  <path d="M210 99H244" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/>
+  <path d="M420 99H454" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/>
+  <path d="M630 99H664" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/>
+  <path d="M840 99H874" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/>
+  <path d="M965 158V194" stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#a)"/>
+
+  <rect class="box" x="40" y="200" width="1010" height="190" rx="14"/>
+  <text class="num" x="58" y="232">6</text><text class="ttl" x="58" y="260">Publish or stage</text>
+  <g>
+    <rect x="58" y="284" width="290" height="84" rx="10" fill="#0b1220" stroke="#1e293b"/>
+    <text class="ttl" x="74" y="312" style="font-size:17px">YouTube</text>
+    <text class="cap" x="74" y="336">upload node, private + scheduled</text>
+    <text class="cap" x="74" y="356">needs a YouTube credential in n8n</text>
+    <rect x="368" y="284" width="290" height="84" rx="10" fill="#0b1220" stroke="#1e293b"/>
+    <text class="ttl" x="384" y="312" style="font-size:17px">Instagram / Facebook</text>
+    <text class="cap" x="384" y="336">queue in an R2 bucket, then a</text>
+    <text class="cap" x="384" y="356">scheduled job posts what is due</text>
+    <rect x="678" y="284" width="352" height="84" rx="10" fill="#0b1220" stroke="#1e293b"/>
+    <text class="ttl" x="694" y="312" style="font-size:17px">Local folders</text>
+    <text class="cap" x="694" y="336">out/ready and out/tiktok: clip + metadata,</text>
+    <text class="cap" x="694" y="356">for manual posting (no account needed)</text>
+  </g>
+</svg>

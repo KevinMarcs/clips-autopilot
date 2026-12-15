@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">clips-autopilot logo: a wide frame with a vertical clip cut out of it</title>
+  <rect width="256" height="256" rx="56" fill="#0f172a"/>
+  <!-- wide 16:9 source frame -->
+  <rect x="24" y="70" width="208" height="117" rx="14" fill="none" stroke="#475569" stroke-width="6" stroke-dasharray="4 10" stroke-linecap="round"/>
+  <!-- vertical 9:16 clip -->
+  <rect x="90" y="36" width="76" height="184" rx="14" fill="#2dd4bf"/>
+  <!-- tracked face -->
+  <circle cx="128" cy="104" r="21" fill="#0f172a"/>
+  <path d="M96 150c4-18 18-26 32-26s28 8 32 26" fill="#0f172a"/>
+  <rect x="106" y="86" width="44" height="36" rx="12" fill="none" stroke="#fde047" stroke-width="4"/>
+  <!-- caption bar -->
+  <rect x="102" y="176" width="52" height="12" rx="6" fill="#fde047"/>
+</svg>

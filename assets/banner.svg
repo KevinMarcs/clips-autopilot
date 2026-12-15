@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="t">
+  <title id="t">clips-autopilot</title>
+  <rect width="1200" height="280" rx="28" fill="#0f172a"/>
+  <g transform="translate(60 38) scale(0.8)">
+    <rect x="24" y="70" width="208" height="117" rx="14" fill="none" stroke="#475569" stroke-width="6" stroke-dasharray="4 10" stroke-linecap="round"/>
+    <rect x="90" y="36" width="76" height="184" rx="14" fill="#2dd4bf"/>
+    <circle cx="128" cy="104" r="21" fill="#0f172a"/>
+    <path d="M96 150c4-18 18-26 32-26s28 8 32 26" fill="#0f172a"/>
+    <rect x="106" y="86" width="44" height="36" rx="12" fill="none" stroke="#fde047" stroke-width="4"/>
+    <rect x="102" y="176" width="52" height="12" rx="6" fill="#fde047"/>
+  </g>
+  <text x="300" y="132" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#f8fafc">clips-autopilot</text>
+  <text x="302" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#94a3b8">Long video in. Vertical clips with captions out.</text>
+  <rect x="302" y="208" width="120" height="6" rx="3" fill="#2dd4bf"/>
+  <rect x="432" y="208" width="40" height="6" rx="3" fill="#fde047"/>
+</svg>
